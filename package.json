@@ -1,0 +1,23 @@
+{
+  "name": "soroush-app",
+  "version": "1.0.0",
+  "description": "پیام‌رسان سروش برای لینوکس",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "ir.soroush.desktop",
+    "productName": "Soroush",
+    "linux": {
+      "target": ["rpm", "deb", "AppImage"],
+      "category": "Network"
+    },
+    "files": ["main.js", "preload.js", "icon.png"]
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
